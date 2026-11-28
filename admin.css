@@ -1,0 +1,50 @@
+[hidden]{display:none!important}
+body.admin{background:var(--gris)}
+.connexion{min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 80% 20%,var(--bleu2),var(--nuit) 70%);padding:20px}
+.boite-connexion{background:#fff;border-radius:var(--rayon);padding:32px;width:min(380px,100%);display:flex;flex-direction:column;gap:14px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.boite-connexion img{border-radius:10px}
+.boite-connexion label{text-align:left;font-weight:600;display:flex;flex-direction:column;gap:6px}
+.erreur{color:#c0392b;font-weight:700;margin:0}
+.btn-bleu{background:var(--bleu);color:#fff}
+.btn-contour-bleu{border-color:var(--bleu);color:var(--bleu);background:#fff}
+.adm-entete{position:sticky;top:0;z-index:20;background:#fff;display:flex;align-items:center;gap:14px;padding:10px 18px;box-shadow:0 2px 12px rgba(0,0,0,.08);flex-wrap:wrap}
+.adm-entete .marque img{height:38px}
+.onglets{scrollbar-width:none;display:flex;gap:6px;flex:1;overflow-x:auto;position:static;flex-direction:row;padding:0;box-shadow:none;background:none}
+.onglets button{border:0;background:var(--gris);padding:.6em 1em;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap;color:var(--texte)}
+.onglets button.actif{background:var(--bleu);color:#fff}
+.adm-main{width:min(1150px,94%);margin:24px auto 60px}
+.adm-main section{padding:0;display:flex;flex-direction:column;gap:16px}
+.adm-main section[hidden]{display:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:#fff;border-radius:var(--rayon);padding:20px;box-shadow:var(--ombre)}
+.stat strong{display:block;font-size:2rem;color:var(--bleu);font-family:Georgia,serif}
+.stat span{color:var(--doux);font-size:.9rem}
+.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bloc{background:#fff;border-radius:var(--rayon);padding:20px;box-shadow:var(--ombre);display:flex;flex-direction:column;gap:12px}
+.bloc label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+.avertissement{border-left:5px solid var(--or)}
+.liste-simple{list-style:none;padding:0;margin:0}
+.liste-simple li{padding:8px 0;border-bottom:1px solid #eef2f8}
+.liste-simple li:last-child{border:0}
+.liens-rapides{display:flex;flex-wrap:wrap;gap:10px}
+.titre-barre{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.titre-barre h2{margin:0}
+.aide{color:var(--doux);margin:0}
+.filtres{display:flex;gap:10px;flex-wrap:wrap}
+.filtres input{flex:2;min-width:220px}.filtres select{flex:1;min-width:160px}
+.table-scroll{overflow-x:auto;background:#fff;border-radius:var(--rayon);box-shadow:var(--ombre)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #eef2f8;vertical-align:top}
+th{background:var(--bleu);color:#fff;font-weight:600;white-space:nowrap}
+td small{color:var(--doux)}
+.pastille{display:inline-block;padding:.2em .7em;border-radius:999px;font-size:.8rem;font-weight:700;white-space:nowrap}
+.s-Nouveau{background:#e3f0ff;color:#0b4fa8}.s-Contacté{background:#fff4d6;color:#8a6200}.s-Devis{background:#f1e6ff;color:#5e2ca5}
+.s-Client{background:#dcf7e6;color:#137a3a}.s-Perdu{background:#fde4e1;color:#a3271b}
+.mini{border:0;background:var(--gris);border-radius:8px;padding:.35em .6em;cursor:pointer;font-size:1rem;text-decoration:none;display:inline-block}
+.vide{color:var(--doux);text-align:center;padding:24px}
+dialog{border:0;border-radius:var(--rayon);padding:24px;width:min(560px,94%);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(7,25,58,.6)}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.champs label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:.9rem}
+.champs .large{grid-column:1/-1}
+@media (max-width:800px){.onglets{order:3;flex-basis:100%}.adm-entete{justify-content:space-between}.stats{grid-template-columns:1fr 1fr}.deux-col,.champs{grid-template-columns:1fr}.adm-entete .marque span{display:none}}

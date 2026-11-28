@@ -1,0 +1,38 @@
+/* =====================================================================
+   FICHIER DE RÉGLAGES DE BOKA MOBILITY SERVICE
+   ---------------------------------------------------------------------
+   C'est le SEUL fichier à modifier pour mettre vos vraies informations.
+   Changez seulement le texte entre les guillemets " ".
+   Ne supprimez pas les virgules à la fin des lignes.
+   ===================================================================== */
+window.BOKA_CONFIG = {
+
+  // 1) NUMÉRO WHATSAPP : indicatif pays + numéro, SANS "+", SANS espace, SANS 0 devant.
+  //    Exemple Côte d'Ivoire : 2250700000000  (225 puis les 10 chiffres)
+  whatsapp: "2250700000000",
+
+  // 2) NUMÉRO DE TÉLÉPHONE affiché sur le site (format libre)
+  telephone: "+225 07 00 00 00 00",
+
+  // 3) ADRESSE DE VOTRE PAGE FACEBOOK "BOKA Mobility Service"
+  //    Ouvrez votre page Facebook, copiez l'adresse en haut du navigateur et collez-la ici.
+  facebook: "https://www.facebook.com/BOKAMobilityService",
+
+  // 4) E-MAIL de contact affiché sur le site
+  email: "contact@bokamobility.ci",
+
+  // 5) VILLE / ADRESSE
+  adresse: "Abidjan, Côte d'Ivoire",
+
+  // 6) HORAIRES (le site, lui, reste ouvert 24h/24)
+  horaires: "Lundi au samedi : 8h – 18h • Messages WhatsApp 24h/24",
+
+  // 7) ANNONCE en haut du site (laissez "" pour ne rien afficher)
+  annonce: "🎁 Audit 360 de votre flotte : premier diagnostic offert. Écrivez-nous sur WhatsApp !",
+
+  // 8) MOT DE PASSE DE L'ESPACE PRIVÉ (empreinte chiffrée, pas le mot de passe lui-même).
+  //    Mot de passe de départ : Boka2026!
+  //    Pour le changer : ouvrez admin.html, connectez-vous, onglet "Réglages",
+  //    tapez un nouveau mot de passe, copiez le code obtenu et collez-le ici.
+  motDePasseEmpreinte: "8557e167033059552d3db6c0bcf3cc9214b4faf9f5ee0a5b0476d0926eda3242"
+};

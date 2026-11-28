@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Espace privé – BOKA Mobility Service</title>
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="config.js"></script>
+</head>
+<body class="admin">
+
+<!-- CONNEXION -->
+<section id="ecranConnexion" class="connexion">
+  <form id="formConnexion" class="boite-connexion">
+    <img src="assets/img/logo.jpg" alt="BOKA Mobility Service">
+    <h1>Espace privé BOKA</h1>
+    <label>Mot de passe<input type="password" id="mdp" autocomplete="current-password" required></label>
+    <button class="btn btn-or" type="submit">Se connecter</button>
+    <p class="erreur" id="erreur" hidden>Mot de passe incorrect.</p>
+    <a href="index.html">← Retour au site</a>
+  </form>
+</section>
+
+<!-- APPLICATION -->
+<div id="appli" hidden>
+  <header class="adm-entete">
+    <div class="marque"><img src="assets/img/logo.jpg" alt=""><span>Espace BOKA</span></div>
+    <nav class="onglets" id="onglets">
+      <button data-onglet="tableau" class="actif">📊 Tableau de bord</button>
+      <button data-onglet="clients">👥 Clients &amp; demandes</button>
+      <button data-onglet="rdv">📅 Rendez-vous</button>
+      <button data-onglet="pub">📣 Publier</button>
+      <button data-onglet="sauvegarde">💾 Sauvegarde</button>
+      <button data-onglet="reglages">⚙️ Réglages</button>
+    </nav>
+    <button class="btn petit btn-contour-bleu" id="deconnexion">Se déconnecter</button>
+  </header>
+
+  <main class="adm-main">
+    <!-- TABLEAU DE BORD -->
+    <section data-panneau="tableau">
+      <h2>Bonjour 👋</h2>
+      <div class="stats" id="stats"></div>
+      <div class="deux-col">
+        <div class="bloc"><h3>Prochains rendez-vous</h3><ul id="prochainsRdv" class="liste-simple"></ul></div>
+        <div class="bloc"><h3>Clients à relancer</h3><ul id="aRelancer" class="liste-simple"></ul></div>
+      </div>
+      <div class="bloc">
+        <h3>Liens rapides</h3>
+        <div class="liens-rapides">
+          <a class="btn btn-wa" href="https://web.whatsapp.com" target="_blank" rel="noopener">WhatsApp Web</a>
+          <a class="btn btn-fb" id="lienFb" target="_blank" rel="noopener" href="#">Ma page Facebook</a>
+          <a class="btn btn-or" href="https://business.facebook.com/latest/inbox" target="_blank" rel="noopener">Messages Facebook</a>
+          <a class="btn btn-bleu" href="index.html" target="_blank">Voir mon site</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section data-panneau="clients" hidden>
+      <div class="titre-barre"><h2>Clients &amp; demandes</h2><button class="btn btn-or" id="nouveauClient">+ Ajouter</button></div>
+      <p class="aide">Quand un client vous écrit sur WhatsApp ou Facebook, ajoutez-le ici pour le suivre jusqu'à la signature.</p>
+      <div class="filtres">
+        <input id="recherche" placeholder="🔎 Rechercher un nom, une entreprise, un téléphone…">
+        <select id="filtreStatut"><option value="">Tous les statuts</option></select>
+      </div>
+      <div class="table-scroll"><table id="tableClients"><thead><tr><th>Date</th><th>Nom / entreprise</th><th>Téléphone</th><th>Service</th><th>Véhicules</th><th>Statut</th><th></th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <!-- RENDEZ-VOUS -->
+    <section data-panneau="rdv" hidden>
+      <div class="titre-barre"><h2>Rendez-vous &amp; tâches</h2><button class="btn btn-or" id="nouveauRdv">+ Ajouter</button></div>
+      <div class="table-scroll"><table id="tableRdv"><thead><tr><th>Fait</th><th>Date</th><th>Heure</th><th>Client</th><th>Objet</th><th></th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <!-- PUBLIER -->
+    <section data-panneau="pub" hidden>
+      <h2>Publier une offre sur Facebook et WhatsApp</h2>
+      <p class="aide">Choisissez un modèle, modifiez le texte si besoin, puis cliquez sur un bouton de partage.</p>
+      <div class="bloc">
+        <label>Modèle<select id="modelePub"></select></label>
+        <label>Texte de la publication<textarea id="textePub" rows="8"></textarea></label>
+        <div class="liens-rapides">
+          <button class="btn btn-bleu" id="copierPub">📋 Copier le texte</button>
+          <a class="btn btn-wa" id="partWa" target="_blank" rel="noopener" href="#">Partager sur WhatsApp</a>
+          <a class="btn btn-fb" id="partFb" target="_blank" rel="noopener" href="#">Partager sur Facebook</a>
+        </div>
+        <p class="aide">Astuce Facebook : le texte est copié automatiquement, collez-le (appui long → Coller) dans la fenêtre de partage.</p>
+      </div>
+    </section>
+
+    <!-- SAUVEGARDE -->
+    <section data-panneau="sauvegarde" hidden>
+      <h2>Sauvegarde de vos données</h2>
+      <div class="bloc avertissement">
+        <p><strong>Important :</strong> vos clients et rendez-vous sont enregistrés <strong>dans ce navigateur, sur cet appareil</strong>. Faites une sauvegarde chaque semaine. Pour utiliser un autre appareil (ex. téléphone), téléchargez la sauvegarde ici puis ouvrez-la sur l'autre appareil avec « Restaurer ».</p>
+      </div>
+      <div class="liens-rapides">
+        <button class="btn btn-or" id="exportJson">⬇️ Télécharger la sauvegarde</button>
+        <label class="btn btn-bleu">⬆️ Restaurer une sauvegarde<input type="file" id="importJson" accept=".json,application/json" hidden></label>
+        <button class="btn btn-wa" id="exportCsv">📄 Exporter les clients (Excel)</button>
+      </div>
+    </section>
+
+    <!-- RÉGLAGES -->
+    <section data-panneau="reglages" hidden>
+      <h2>Réglages</h2>
+      <div class="bloc">
+        <h3>Changer le mot de passe</h3>
+        <ol class="aide">
+          <li>Tapez votre nouveau mot de passe ci-dessous (au moins 8 caractères).</li>
+          <li>Cliquez sur « Générer le code » puis « Copier ».</li>
+          <li>Sur GitHub, ouvrez le fichier <b>config.js</b>, cliquez sur le crayon ✏️, remplacez le code après <b>motDePasseEmpreinte:</b> (entre les guillemets), puis « Commit changes ».</li>
+        </ol>
+        <label>Nouveau mot de passe<input type="password" id="nouveauMdp"></label>
+        <div class="liens-rapides"><button class="btn btn-or" id="genererCode">Générer le code</button><button class="btn btn-bleu" id="copierCode">📋 Copier</button></div>
+        <input id="codeMdp" readonly placeholder="Le code apparaîtra ici">
+      </div>
+      <div class="bloc">
+        <h3>Coordonnées du site (WhatsApp, Facebook, téléphone…)</h3>
+        <p class="aide">Elles se changent dans le fichier <b>config.js</b> sur GitHub. Valeurs actuelles :</p>
+        <ul class="liste-simple" id="cfgActuelle"></ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- FENÊTRE D'ÉDITION -->
+<dialog id="fenetre">
+  <form method="dialog" id="formFenetre">
+    <h3 id="titreFenetre"></h3>
+    <div id="champsFenetre" class="champs"></div>
+    <div class="liens-rapides">
+      <button class="btn btn-or" value="ok">Enregistrer</button>
+      <button class="btn btn-bleu" value="annuler" formnovalidate>Annuler</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="admin.js"></script>
+</body>
+</html>
