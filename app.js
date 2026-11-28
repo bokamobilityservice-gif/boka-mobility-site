@@ -21,7 +21,16 @@
   // Coordonnées
   document.querySelectorAll("[data-cfg]").forEach(function (el) { el.textContent = C[el.getAttribute("data-cfg")] || ""; });
   document.querySelectorAll("[data-cfg-tel]").forEach(function (a) { a.textContent = C.telephone; a.href = "tel:" + String(C.telephone).replace(/[^\d+]/g, ""); });
-  document.querySelectorAll("[data-cfg-mail]").forEach(function (a) { a.textContent = C.email; a.href = "mailto:" + C.email; });
+  document.querySelectorAll("[data-cfg-mail]").forEach(function (a) {
+    a.textContent = C.email; a.href = "mailto:" + C.email;
+    // Deuxième e-mail (email2) : ajouté juste en dessous, seulement s'il est rempli
+    if (C.email2) {
+      var ligne = a.parentNode, copie = ligne.cloneNode(true), lien = copie.querySelector("a");
+      lien.removeAttribute("data-cfg-mail");
+      lien.textContent = C.email2; lien.href = "mailto:" + C.email2;
+      ligne.parentNode.insertBefore(copie, ligne.nextSibling);
+    }
+  });
 
   // Annonce
   var ann = document.getElementById("annonce");

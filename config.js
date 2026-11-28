@@ -18,8 +18,11 @@ window.BOKA_CONFIG = {
   //    Ouvrez votre page Facebook, copiez l'adresse en haut du navigateur et collez-la ici.
   facebook: "https://www.facebook.com/BOKAMobilityService",
 
-  // 4) E-MAIL de contact affiché sur le site
-  email: "contact@bokamobility.ci",
+  // 4) E-MAILS de contact affichés sur le site
+  //    email  = adresse principale (Gmail)
+  //    email2 = deuxième adresse (Outlook). Laissez "" pour ne pas l'afficher.
+  email: "bokamobilityservice@gmail.com",
+  email2: "bokamobilityservice@outlook.com",
 
   // 5) VILLE / ADRESSE
   adresse: "Abidjan, Côte d'Ivoire",
