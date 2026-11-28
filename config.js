@@ -37,5 +37,5 @@ window.BOKA_CONFIG = {
   //    Mot de passe de départ : Boka2026!
   //    Pour le changer : ouvrez admin.html, connectez-vous, onglet "Réglages",
   //    tapez un nouveau mot de passe, copiez le code obtenu et collez-le ici.
-  motDePasseEmpreinte: "8557e167033059552d3db6c0bcf3cc9214b4faf9f5ee0a5b0476d0926eda3242"
+  motDePasseEmpreinte: "c42aae529dd8a1278c578c08df69f4e61f929fa6f49feea00fa53563b91a5393"
 };
