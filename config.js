@@ -8,15 +8,15 @@
 window.BOKA_CONFIG = {
 
   // 1) NUMÉRO WHATSAPP : indicatif pays + numéro, SANS "+", SANS espace, SANS 0 devant.
-  //    Exemple Côte d'Ivoire : 2250700000000  (225 puis les 10 chiffres)
-  whatsapp: "2250700000000",
+  //    Exemple Côte d'Ivoire : 2250716153737  (225 puis les 10 chiffres)
+  whatsapp: "2250716153737",
 
   // 2) NUMÉRO DE TÉLÉPHONE affiché sur le site (format libre)
-  telephone: "+225 07 00 00 00 00",
+  telephone: "+225 07 07 75 70 24",
 
   // 3) ADRESSE DE VOTRE PAGE FACEBOOK "BOKA Mobility Service"
   //    Ouvrez votre page Facebook, copiez l'adresse en haut du navigateur et collez-la ici.
-  facebook: "https://www.facebook.com/BOKAMobilityService",
+  facebook: "https://www.facebook.com/profile.php?id=61596408888002",
 
   // 4) E-MAILS de contact affichés sur le site
   //    email  = adresse principale (Gmail)
